@@ -1,0 +1,41 @@
+/* src/styles/global.css */
+
+/* Estilo para el cuerpo y fuente general */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa; /* Color de fondo suave */
+}
+
+/* Modificación de la barra de navegación para un toque visual */
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+    color: #ffc107 !important; /* Un amarillo vibrante para destacar */
+}
+
+/* Ajuste en la separación de las tarjetas en el listado */
+.card {
+    border-radius: 10px;
+    transition: transform 0.2s;
+    border: none;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Estilo para el detalle de las recetas */
+.list-group-item {
+    border-color: #eee;
+}
+
+/* Estilo para botones de acción específicos */
+.btn-primary {
+    background-color: #28a745; /* Green for "Ver Receta" */
+    border-color: #28a745;
+}
+.btn-primary:hover {
+    background-color: #1e7e34;
+    border-color: #1c7430;
+}
